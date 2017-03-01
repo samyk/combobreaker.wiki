@@ -1,0 +1,1 @@
+Please post information on how to wire the stepper, servo, and rotary encoder to the PCB.    The schematics only identify "pins" however there is a lack of detail on which  color wire from these components connect to the header pins?  ergo, is a mapping is need on how to wiring this thing.  :)
